@@ -1,0 +1,6 @@
+order_id,customer_id,customer_name,order_date,category,sales_amount,profit,delivery_days
+1,101,John,2023-01-15,Furniture,500,80,2
+2,102,Alice,2023-02-18,Technology,700,150,4
+3,101,John,2023-03-20,Office Supplies,200,40,3
+4,103,David,2023-04-10,Furniture,450,60,2
+5,104,Sophia,2023-05-25,Technology,900,200,1
